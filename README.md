@@ -15,13 +15,15 @@ The latest SDK5 version of CloudHSM JCE is required. They should be installed us
 The examples are tested on Amazon Linux 2 and Amazon Linux 2023. You will need to have the following packages installed:
 
 * OpenJDK 17
-* Apache Maven 3.0.5
+* Apache Maven 3.6.3 or later
 
-You can install these packages on Amazon Linux 2 (or Amazon Linux 2023) by running
+You can install these packages on Amazon Linux 2023 by running
 
 ```sh
-sudo yum install -y java-17-amazon-corretto-devel maven
+sudo dnf install -y java-17-amazon-corretto-devel maven
 ```
+
+On Amazon Linux 2, the `maven` package (3.0.5) is too old. Install Java with `sudo yum install -y java-17-amazon-corretto-devel`, then [download and install Apache Maven 3.6.3 or later](https://maven.apache.org/download.cgi).
 
 ### Building
 
